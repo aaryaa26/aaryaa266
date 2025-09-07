@@ -1,4 +1,4 @@
-# 👋 Hello! I'm John Doe
+# 👋 Hello! 
 
 Welcome to my GitHub profile! I'm a passionate developer, problem-solver, and lifelong learner.
 
